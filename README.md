@@ -25,6 +25,14 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 * **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling.
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 
+* **Cross-Scale Isomorphism:** Self-similar structural correspondence across distinct physical and informational hierarchies without dimensional rescaling. （階層間同型性：次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
+
+> **Note on Simulation Visualization / シミュレーション描画に関する注記:**  
+> While the foundational frame rate $C_n$ in this theory is strictly defined as a discrete cyclic step, the visual simulations and animations in this repository interpolate trajectories continuously for visual clarity and intuitive comprehension of the phase geometry.  
+> 本理論における基準フレームレート $C_n$ は本質的に離散的な巡回ステップ（位相跳躍）として定義されていますが、本リポジトリ内の視覚シミュレーションおよびアニメーションでは、位相幾何学的な軌道構造を直感的に把握しやすくするため、描画上は連続軌道として補間表示しています。
+
+---
+
 # Discrete-Time-As-Cyclic-Rotation
 An axiomatic discrete-algebraic framework replacing continuous time t with finite quaternion frame updates (C_n), Planck-scale rounding residues, Coxeter folding gear trains, and emergent gravity/momentum via orthogonal projection (P1+P2=1).
 # Discrete-Time-As-Cyclic-Rotation
