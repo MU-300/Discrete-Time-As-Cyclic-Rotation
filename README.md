@@ -55,10 +55,10 @@ When high-dimensional discrete rotations ( $`S^3`$) are stereographically projec
 
 | Concept / 概念 | Conventional Continuous Physics / 従来の連続物理学 | Discrete Frame-Update Architecture / $`C_n`$ コマ送りアーキテクチャ |
 | :--- | :--- | :--- |
-| **Nature of Time ** <br>時間の正体 | External continuous parameter $`t \in \mathbb{R} `$ |**Discrete Frame-Update Count** $` k \in \mathbb{Z}_n `$ (internal cyclic clock $` C_n`$) |
-| **Celestial Motion ** <br>天体の運行 | Orbital velocity $`v(t)`$ governed by continuous differential equations |**Hierarchical Cycle Ratios** between nested 3D rotational projections |
-| **Planck Scale ** <br>プランクスケール | Metric cutoff where continuous spacetime breaks down ( $`t_P, \ell_P`$) |**Minimum 1-Frame Rounding Residue** (irreducible rotational pitch) |
-| **Arrow of Time ** <br>時間の矢（不可逆性） | Thermodynamic entropy increase in continuous phase space |**Irreversible Orthogonal Projection ( $`P_1 P_2 = 0 `$ )** & structural apoptosis ( $` P_2`$ ) |
+|  **Nature of Time**  <br>時間の正体 | External continuous parameter $`t \in \mathbb{R} `$ |**Discrete Frame-Update Count** $` k \in \mathbb{Z}_n `$ (internal cyclic clock $` C_n`$) |
+|  **Celestial Motion**  <br>天体の運行 | Orbital velocity $`v(t)`$ governed by continuous differential equations |**Hierarchical Cycle Ratios** between nested 3D rotational projections |
+|  **Planck Scale**  <br>プランクスケール | Metric cutoff where continuous spacetime breaks down ( $`t_P, \ell_P`$) |**Minimum 1-Frame Rounding Residue** (irreducible rotational pitch) |
+|  **Arrow of Time**  <br>時間の矢（不可逆性） | Thermodynamic entropy increase in continuous phase space |**Irreversible Orthogonal Projection ( $`P_1 P_2 = 0 `$ )** & structural apoptosis ( $` P_2`$ ) |
 
 ---
 
@@ -75,7 +75,7 @@ $$E_8 \longrightarrow H_4 \longrightarrow F_4 \longrightarrow D_4 \longrightarro
    * Because the gear ratios ( $`\phi, \sqrt{2}, \sqrt{3}`$) are mutually incommensurable **irrationals**, a full revolution of the galactic master gear never returns lower gears to an identical phase, preventing periodic deadlock.
    * Because quaternion rotations are **non-commutative** ( $`q_1 q_2 \neq q_2 q_1`$), the multiplication order of frame updates establishes an irreversible causal sequence.
 
-* **宇宙のギヤトレインと非可換・無理数比の役割： ** ノードダイヤグラムの折り畳み経路（ $`E_8 \to H_4 \to F_4 \to D_4 \to G_2 \to B_2 \times \tilde{A}_1 `$ ）は、銀河腕という巨大な親ギヤから、太陽・木星の反転二重重力系、そして地球・月のクリフォード・トーラスという小さな子ギヤへと噛み合う歯車連鎖を形成します。各段のギア比が $` \phi, \sqrt{2}, \sqrt{3}`$ という**無理数 ** であり、かつ回転が**非可換** であるため、歯車は決して同じ位相に戻って静止（デッドロック）することがなく、開いた螺旋と一方向の因果順序を生み続けます。
+* **宇宙のギヤトレインと非可換・無理数比の役割：** ノードダイヤグラムの折り畳み経路（ $`E_8 \to H_4 \to F_4 \to D_4 \to G_2 \to B_2 \times \tilde{A}_1 `$ ）は、銀河腕という巨大な親ギヤから、太陽・木星の反転二重重力系、そして地球・月のクリフォード・トーラスという小さな子ギヤへと噛み合う歯車連鎖を形成します。各段のギア比が $` \phi, \sqrt{2}, \sqrt{3}`$ という **無理数**  であり、かつ回転が **非可換**  であるため、歯車は決して同じ位相に戻って静止（デッドロック）することがなく、開いた螺旋と一方向の因果順序を生み続けます。
 
 ---
 
@@ -83,7 +83,7 @@ $$E_8 \longrightarrow H_4 \longrightarrow F_4 \longrightarrow D_4 \longrightarro
 
 Setting **Earth's orbital cycle as the unit reference gear ( $`R_{\text{Earth}} = 1 `$ )** and multiplying the discrete Coxeter folding steps along the node diagram yields an algebraic gear ratio that matches astronomical observations across spiral galaxies in order of magnitude ($` 10^8`$):
 
-**地球の公転を基準の単位ギヤ ( $`R_{\text{Earth}} = 1`$ ) ** と置き、ノードダイヤグラムの折り畳み段数を掛け合わせた代数的ギヤ比は、人間の時間単位を介さない天文学の観測比率と桁（オーダー）レベルで一致します（詳細な導出ステップは**[SUPPLEMENT_GEAR_RATIOS.md](./SUPPLEMENT_GEAR_RATIOS.md)** を参照）。
+ **地球の公転を基準の単位ギヤ ( $`R_{\text{Earth}} = 1`$ )**  と置き、ノードダイヤグラムの折り畳み段数を掛け合わせた代数的ギヤ比は、人間の時間単位を介さない天文学の観測比率と桁（オーダー）レベルで一致します（詳細な導出ステップは **[SUPPLEMENT_GEAR_RATIOS.md](./SUPPLEMENT_GEAR_RATIOS.md)**  を参照）。
 
 | Scale / 階層 | Coxeter Folding Origin / コクセター折り畳み由来 | Algebraic Gear Ratio (Earth = 1) / 代数ギヤ比 | Observed Astronomical Ratio / 観測値（地球公転 = 1） |
 | :--- | :--- | :--- | :--- |
