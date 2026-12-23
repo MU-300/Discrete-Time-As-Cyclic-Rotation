@@ -1,7 +1,7 @@
 * **Author / 著者:** Moriaki Mizuno (`MU-300`)
 * **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
 * [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25476145.svg)](https://doi.org/10.5281/zenodo.25476145)
-* **License / ライセンス:** CC0 1.0 Universal (Public Domain Dedication)
+* [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
 ---
 
@@ -38,12 +38,12 @@ An axiomatic discrete-algebraic framework replacing continuous time t with finit
 # Discrete-Time-As-Cyclic-Rotation
 (時間とは何か： $`C_n`$ 離散コマ送りとコクセター・ギヤトレイン、直交射影による重力・運動量の再定義)
 
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
-
 > **Supplement Document / 数理補足資料:**
 > For the explicit step-by-step algebraic derivation of hierarchical Coxeter gear ratios from the Earth–Moon Clifford torus ( $`1`$) up to galactic spiral arms ( $` 10^8`$ order), see **[SUPPLEMENT_GEAR_RATIOS.md](./SUPPLEMENT_GEAR_RATIOS.md)**.
 
----
+> **Note on Structural Singularity Avoidance / 構造的な特異点回避について：**  
+> Rather than presenting empirical claims or ad hoc quantum corrections, this framework addresses singularity avoidance purely as **mathematical consistency**: under orthogonal projection ($P_1 + P_2 = 1,\; P_1 P_2 = 0$) and the discrete cyclic group $C_n$, divergences do not structurally arise. The boundary state $(P_1, P_2) = (0, 1)$ is not a terminal singularity, but a cyclic refolding point initiating the next period.  
+> 本リポジトリにおける特異点回避（`singularity-avoidance`）は、観測で証明された事実や後付けの量子補正としてではなく、**「直交射影（$P_1 + P_2 = 1,\; P_1 P_2 = 0$）と離散巡回群 $C_n$ のもとで発散を構造的に生じさせない、数理的な一貫性」**として位置づけられる。境界状態 $(P_1, P_2) = (0, 1)$ は終端の特異点ではなく、次の周期を立ち上げる巡回的な折り返し点である。
 
 ## 0. Axiomatic Core / 公理的コア：連続時間 $`t `$ の排除と $` C_n`$ コマ送り基準
 
